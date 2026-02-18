@@ -166,7 +166,7 @@ export default function RestaurantForm({
                 onChange={() => toggleCertifier(c.id)}
                 className="accent-blue-700"
               />
-              <span className="text-xs">{c.short_name || c.name}</span>
+              <span className="text-xs">{c.name}</span>
             </label>
           ))}
         </div>
