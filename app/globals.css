@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  direction: rtl;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #f9fafb;
+  color: #111827;
+}
